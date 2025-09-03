@@ -27,5 +27,27 @@ public class Solution {
     }
 }
 
+#2 A string (sequence of letters).
+Two numbers (start index and end index).
+You need to print the substring from the string starting at start index and stopping at end - 1 (because Java’s substring method excludes the end).
+    import java.io.*;
+import java.util.*;
+import java.text.*;
+import java.math.*;
+import java.util.regex.*;
+
+public class Solution {
+
+    public static void main(String[] args) {
+        Scanner in = new Scanner(System.in);
+        String S = in.next();
+        int start = in.nextInt();
+        int end = in.nextInt();
+        
+        // Print the substring from start (inclusive) to end (exclusive)
+        System.out.println(S.substring(start, end));
+    }
+}
+
 
 
